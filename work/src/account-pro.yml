@@ -1,0 +1,5 @@
+- id: agent-default-model
+  config:
+    provider: deepseek-account
+    model: deepseek-v4-pro
+    reasoningEffort: high

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>io.github.helloiamhuman.trio</string>
+<key>CFBundleName</key><string>Trio</string>
+<key>CFBundleDisplayName</key><string>Trio</string>
+<key>CFBundleExecutable</key><string>Trio</string>
+<key>CFBundleIconFile</key><string>Trio.icns</string>
+<key>CFBundleShortVersionString</key><string>2.4</string>
+<key>CFBundleVersion</key><string>26</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+<key>NSScreenCaptureUsageDescription</key><string>Choose a window or area for one Appshot, or explicitly start a local, view-only preview of selected harness windows. Live view captures no audio and saves no video.</string>
+<key>NSAccessibilityUsageDescription</key><string>Arrange the original harness windows you select, follow their movement with Direct tabs, and restore their positions when you finish.</string>
+</dict></plist>
